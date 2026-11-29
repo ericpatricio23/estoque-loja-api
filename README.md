@@ -1,6 +1,6 @@
 # Deadline Store API
 
-![CI](https://github.com/ericpatricio23/dead-line-store-spring/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/ericpatricio23/estoque-loja-api/actions/workflows/ci.yml/badge.svg)
 
 API REST de estoque e vendas da **Deadline**, loja física em Alegrete (RS), feita com Spring Boot. Faz parte de um sistema maior: o projeto completo, com a interface e a orquestração de produção, está em [estoque-loja](https://github.com/ericpatricio23/estoque-loja).
 
